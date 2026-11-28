@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ArrowUpRight, Mail } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CheckCircle2, Clock, Mail } from 'lucide-react';
 import { CONTACT_INFO } from '../data/siteData';
 
 const WhatsAppLogo: React.FC<{ className?: string }> = ({ className = 'w-4 h-4' }) => (
@@ -70,27 +70,27 @@ export const CtaSection: React.FC = () => {
           {/* Spacer for Center Glass Architecture Visual */}
           <div className="hidden lg:block lg:col-span-3" />
 
-          {/* Right Floating Testimonial + Brand Mini Card */}
+          {/* Right Floating Quick Info + Pricelist Card (No Reviews) */}
           <div className="lg:col-span-4 flex flex-col gap-4">
-            <div className="glass-card rounded-2xl p-5">
-              <p className="text-sm text-slate-700 leading-relaxed">
-                &ldquo;Tim Afterhours sangat responsif dan rapi mengeksekusi
-                kebutuhan kami. Dari desain hingga sistem operasional berjalan
-                mulus tanpa ribet.&rdquo;
-              </p>
-              <div className="mt-4 flex items-center gap-3">
-                <div className="w-9 h-9 rounded-full bg-gradient-to-br from-blue-600 to-sky-400 text-white font-bold text-xs flex items-center justify-center">
-                  MR
-                </div>
-                <div>
-                  <p className="text-xs font-bold text-slate-900">
-                    Tim Operasional Klien
-                  </p>
-                  <p className="text-[11px] text-slate-500">
-                    Glamping, M-Crew &amp; Nexera POS
-                  </p>
-                </div>
+            <div className="glass-card rounded-2xl p-6 space-y-3.5">
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600">
+                <Clock className="w-4 h-4" />
+                <span>Respon Cepat &amp; Transparan</span>
               </div>
+              <ul className="space-y-2.5 text-sm text-slate-700">
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                  <span>Konsultasi awal gratis tanpa komitmen</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                  <span>Estimasi biaya &amp; timeline jelas di awal</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <CheckCircle2 className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                  <span>Garansi bug-fix &amp; panduan penggunaan</span>
+                </li>
+              </ul>
             </div>
 
             <div className="glass-card rounded-2xl p-5 flex items-center justify-between">
